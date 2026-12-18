@@ -335,17 +335,30 @@ public class MainActivity extends BaseActivity {
             }
         })).attach();
 
-        binding.tabLayout.getTabAt(0).getIcon().setTint(ThemeHelper.themeColorManager(MainActivity.this));
+        for (int index = 0; index < binding.tabLayout.getTabCount(); index++) {
+            TabLayout.Tab tab = binding.tabLayout.getTabAt(index);
+            if (tab != null && tab.getIcon() != null) {
+                if (index == 0) {
+                    tab.getIcon().setTint(ThemeHelper.themeColorManager(MainActivity.this));
+                } else {
+                    tab.getIcon().setTint(ThemeHelper.resolveThemeColor(MainActivity.this, com.google.android.material.R.attr.colorOnSecondary));
+                }
+            }
+        }
 
         binding.tabLayout.addOnTabSelectedListener(new TabLayout.OnTabSelectedListener() {
             @Override
             public void onTabSelected(TabLayout.Tab tab) {
-                tab.getIcon().setTint(ThemeHelper.themeColorManager(MainActivity.this));
+                if (tab.getIcon() != null) {
+                    tab.getIcon().setTint(ThemeHelper.themeColorManager(MainActivity.this));
+                }
             }
 
             @Override
             public void onTabUnselected(TabLayout.Tab tab) {
-                tab.getIcon().setTint(ThemeHelper.resolveThemeColor(MainActivity.this, android.R.attr.textColor));
+                if (tab.getIcon() != null) {
+                    tab.getIcon().setTint(ThemeHelper.resolveThemeColor(MainActivity.this, com.google.android.material.R.attr.colorOnSecondary));
+                }
             }
 
             @Override

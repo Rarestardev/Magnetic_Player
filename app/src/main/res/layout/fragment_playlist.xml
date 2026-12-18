@@ -18,13 +18,39 @@
         android:visibility="gone"
         app:banner_size="banner" />
 
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_add_playlist"
+        android:layout_width="wrap_content"
+        android:layout_height="44dp"
+        android:layout_below="@id/banner_ad"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="@dimen/margin_standard"
+        android:layout_marginTop="@dimen/margin_standard"
+        android:backgroundTint="?colorSecondary"
+        android:clickable="true"
+        android:elevation="4dp"
+        android:text="@string/add_playlist"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:cornerRadius="22dp"
+        app:icon="@drawable/ic_playlist_add"
+        app:iconGravity="start"
+        app:iconSize="20dp"
+        app:iconTint="@color/white"
+        app:strokeWidth="0dp" />
+
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/playlistRecyclerView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:layout_below="@id/btn_add_playlist"
-        android:padding="@dimen/padding_standard"
+        android:clipToPadding="false"
         android:orientation="vertical"
+        android:paddingStart="@dimen/padding_standard"
+        android:paddingEnd="@dimen/padding_standard"
+        android:paddingBottom="140dp"
         android:scrollbars="vertical" />
 
     <androidx.appcompat.widget.AppCompatTextView
@@ -36,23 +62,5 @@
         android:textSize="@dimen/text_size_body1"
         android:textStyle="bold"
         android:visibility="gone" />
-
-    <com.google.android.material.button.MaterialButton
-        android:id="@+id/btn_add_playlist"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_below="@id/banner_ad"
-        android:layout_alignParentTop="true"
-        android:layout_centerHorizontal="true"
-        app:icon="@drawable/ic_playlist_add"
-        app:iconTint="@color/white"
-        app:iconGravity="start"
-        android:layout_marginStart="@dimen/margin_standard"
-        android:layout_marginTop="@dimen/margin_standard"
-        android:backgroundTint="?colorSecondary"
-        android:clickable="true"
-        android:text="@string/add_playlist"
-        android:textColor="@color/white"
-        android:textStyle="bold" />
 
 </RelativeLayout>
