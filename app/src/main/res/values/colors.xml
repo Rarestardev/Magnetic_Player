@@ -4,37 +4,43 @@
     <color name="white">#FFFFFFFF</color>
 
 
-    <color name="top_panel_background_color_center">#CA527E</color>
-    <color name="top_panel_background_color_start">#DC5678</color>
-    <color name="top_panel_background_color_end">#AD4A89</color>
+    <!-- Top Panel Gradient -->
+    <color name="top_panel_background_color_center">#A78BFA</color>
+    <color name="top_panel_background_color_start">#F472B6</color>
+    <color name="top_panel_background_color_end">#7C3AED</color>
 
-    <color name="player_background">#CC121623</color>
+    <!-- Player -->
+    <color name="player_background">#CC10111B</color>
 
-    <color name="icon__music_folder_color">#DC5678</color>
-    <color name="progress_color">#DC5678</color>
+    <!-- Main Accent Colors -->
+    <color name="icon__music_folder_color">#F472B6</color>
+    <color name="progress_color">#A78BFA</color>
 
-    <color name="mid_white_night_mode">#C7C4C4</color>
-    <color name="icons_night_mode">#F3F3F3</color>
-    <color name="second_color_night_mode">#141414</color>
-    <color name="window_background_night_mode">#0F0F0F</color>
+    <!-- Night Mode -->
+    <color name="mid_white_night_mode">#C4BED4</color>
+    <color name="icons_night_mode">#F5F3FF</color>
+    <color name="second_color_night_mode">#191827</color>
+    <color name="window_background_night_mode">#10111B</color>
 
-    <color name="mid_white_light_mode">#2F2F2F</color>
-    <color name="icons_light_mode">#282828</color>
-    <color name="second_color_light_mode">#F8F1EF</color>
+    <!-- Light Mode -->
+    <color name="mid_white_light_mode">#383344</color>
+    <color name="icons_light_mode">#282435</color>
+    <color name="second_color_light_mode">#F4F1FA</color>
     <color name="window_background_light_mode">#FFFFFF</color>
 
+    <!-- Settings -->
+    <color name="settings_btn_color">#A78BFA</color>
 
-    <color name="settings_btn_color">#DC5678</color>
-
+    <!-- Music Items -->
     <color name="music_item_color_light_mode">#FFFFFF</color>
-    <color name="music_item_color_night_mode">#191C1F</color>
+    <color name="music_item_color_night_mode">#191827</color>
 
-
-    <color name="base_color_theme">#DC5678</color>
-    <color name="dark_slate_gray_theme">#2D3D94</color>
-    <color name="red_color_theme">#F44336</color>
-    <color name="purple_color_theme">#7244C1</color>
-    <color name="orange_color_theme">#F4A93A</color>
-    <color name="green_color_theme">#4CAF50</color>
+    <!-- Theme Colors -->
+    <color name="base_color_theme">#A78BFA</color>
+    <color name="dark_slate_gray_theme">#64748B</color>
+    <color name="red_color_theme">#EF4444</color>
+    <color name="purple_color_theme">#A78BFA</color>
+    <color name="orange_color_theme">#F59E0B</color>
+    <color name="green_color_theme">#22C55E</color>
 
 </resources>

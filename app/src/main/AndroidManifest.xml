@@ -25,6 +25,7 @@
         android:label="@string/app_name"
         android:roundIcon="@drawable/mg_player_ic"
         android:supportsRtl="true"
+        android:appCategory="audio"
         android:theme="@style/Theme.MagneticPlayer"
         tools:targetApi="31">
         <activity
