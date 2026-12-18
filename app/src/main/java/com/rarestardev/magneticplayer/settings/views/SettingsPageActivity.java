@@ -4,19 +4,16 @@ import android.os.Bundle;
 
 import androidx.appcompat.app.AppCompatDelegate;
 import androidx.databinding.DataBindingUtil;
-import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.LinearLayoutManager;
 
 import com.rarestardev.magneticplayer.R;
 import com.rarestardev.magneticplayer.databinding.ActivitySettingsPageBinding;
 import com.rarestardev.magneticplayer.model.LanguageItem;
 import com.rarestardev.magneticplayer.model.SystemThemes;
-import com.rarestardev.magneticplayer.model.Themes;
 import com.rarestardev.magneticplayer.settings.adapters.LanguageItemAdapter;
 import com.rarestardev.magneticplayer.settings.storage.LanguageStorage;
 import com.rarestardev.magneticplayer.settings.storage.ThemesStorage;
 import com.rarestardev.magneticplayer.settings.adapters.SystemThemesAdapter;
-import com.rarestardev.magneticplayer.settings.adapters.ThemeAdapter;
 import com.rarestardev.magneticplayer.utilities.Constants;
 import com.rarestardev.magneticplayer.view.activities.BaseActivity;
 
@@ -65,24 +62,10 @@ public class SettingsPageActivity extends BaseActivity {
     }
 
     private void themeColors() {
-        binding.recyclerViewTheme.setLayoutManager(new GridLayoutManager(this, 3));
-        List<Themes> themes = new ArrayList<>();
-        themes.add(new Themes(Constants.THEMES_NAME[0], getColor(R.color.base_color_theme)));
-        themes.add(new Themes(Constants.THEMES_NAME[1], getColor(R.color.orange_color_theme)));
-        themes.add(new Themes(Constants.THEMES_NAME[2], getColor(R.color.dark_slate_gray_theme)));
-        themes.add(new Themes(Constants.THEMES_NAME[3], getColor(R.color.red_color_theme)));
-        themes.add(new Themes(Constants.THEMES_NAME[4], getColor(R.color.purple_color_theme)));
-        themes.add(new Themes(Constants.THEMES_NAME[5], getColor(R.color.green_color_theme)));
-
-        ThemeAdapter adapter = new ThemeAdapter(this, themes);
-        binding.recyclerViewTheme.setAdapter(adapter);
-        binding.recyclerViewTheme.setHasFixedSize(true);
-
         List<SystemThemes> systemThemes = new ArrayList<>();
         systemThemes.add(new SystemThemes("Auto", AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM, R.drawable.ic_auto_mode));
         systemThemes.add(new SystemThemes("Light", AppCompatDelegate.MODE_NIGHT_NO, R.drawable.ic_light_mode));
         systemThemes.add(new SystemThemes("Night", AppCompatDelegate.MODE_NIGHT_YES, R.drawable.ic_mode_night));
-
 
         binding.systemThemeRecycler.setLayoutManager(new LinearLayoutManager(this, LinearLayoutManager.HORIZONTAL, false));
         SystemThemesAdapter systemThemesAdapter = new SystemThemesAdapter(systemThemes, this);

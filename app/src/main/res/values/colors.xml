@@ -3,7 +3,6 @@
     <color name="black">#282828</color>
     <color name="white">#FFFFFFFF</color>
 
-
     <!-- Top Panel Gradient -->
     <color name="top_panel_background_color_center">#A78BFA</color>
     <color name="top_panel_background_color_start">#F472B6</color>
@@ -37,10 +36,5 @@
 
     <!-- Theme Colors -->
     <color name="base_color_theme">#A78BFA</color>
-    <color name="dark_slate_gray_theme">#64748B</color>
-    <color name="red_color_theme">#EF4444</color>
-    <color name="purple_color_theme">#A78BFA</color>
-    <color name="orange_color_theme">#F59E0B</color>
-    <color name="green_color_theme">#22C55E</color>
 
 </resources>

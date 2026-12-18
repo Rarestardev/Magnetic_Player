@@ -21,7 +21,6 @@ import com.rarestardev.magneticplayer.music_utils.music.MusicPlaybackSettings;
 import com.rarestardev.magneticplayer.service.MusicPlayerService;
 import com.rarestardev.magneticplayer.enums.NotificationAction;
 import com.rarestardev.magneticplayer.settings.storage.LanguageStorage;
-import com.rarestardev.magneticplayer.settings.storage.ThemesStorage;
 import com.rarestardev.magneticplayer.utilities.AdNetworkManager;
 import com.rarestardev.magneticplayer.utilities.ClearCache;
 import com.rarestardev.magneticplayer.utilities.Constants;
@@ -57,7 +56,6 @@ public class BaseActivity extends AppCompatActivity {
         EdgeToEdge.enable(this);
         super.onCreate(savedInstanceState);
 
-        handleThemeMode();
         setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_PORTRAIT);
 
         adNetworkManager = new AdNetworkManager(this);
@@ -82,33 +80,6 @@ public class BaseActivity extends AppCompatActivity {
         config.setLocale(locale);
 
         return context.createConfigurationContext(config);
-    }
-
-
-    private void handleThemeMode() {
-        ThemesStorage storage = new ThemesStorage(this);
-        if (storage.getThemeName() != null) {
-            switch (storage.getThemeName()) {
-                case "BaseColor":
-                    setTheme(R.style.Base_Theme_MagneticPlayer);
-                    break;
-                case "Orange":
-                    setTheme(R.style.Orange_Theme_MagneticPlayer);
-                    break;
-                case "DarkSlate":
-                    setTheme(R.style.Dark_Slate_Gray_Theme_MagneticPlayer);
-                    break;
-                case "Red":
-                    setTheme(R.style.Red_Theme_MagneticPlayer);
-                    break;
-                case "Purple":
-                    setTheme(R.style.Purple_Theme_MagneticPlayer);
-                    break;
-                case "Green":
-                    setTheme(R.style.Green_Theme_MagneticPlayer);
-                    break;
-            }
-        }
     }
 
     @Override

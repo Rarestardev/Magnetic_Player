@@ -50,7 +50,6 @@
     <string name="sleep_timer">Sleep Timer</string>
     <string name="apply">Apply</string>
     <string name="stop_timer">Stop Timer</string>
-    <string name="warning_restart_activity_theme">Important! , if you choose a custom appearance,the program will automatically restart.</string>
     <string name="system_theme">System themes</string>
     <string name="appearance">Appearance</string>
     <string name="background" translatable="false">Background</string>

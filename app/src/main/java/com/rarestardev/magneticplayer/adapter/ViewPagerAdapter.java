@@ -18,14 +18,11 @@ public class ViewPagerAdapter extends FragmentStateAdapter {
     @NonNull
     @Override
     public Fragment createFragment(int i) {
-        switch (i) {
-            case 1:
-                return new PlaylistFragment();
-            case 2:
-                return new FavoriteFragment();
-            default:
-                return new TracksFragment();
-        }
+        return switch (i) {
+            case 1 -> new PlaylistFragment();
+            case 2 -> new FavoriteFragment();
+            default -> new TracksFragment();
+        };
     }
 
     @Override

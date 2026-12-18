@@ -71,37 +71,9 @@
             android:orientation="vertical"
             android:visibility="@{ThemeLayoutShow ? View.VISIBLE : View.GONE ,default = gone}">
 
-            <androidx.recyclerview.widget.RecyclerView
-                android:id="@+id/recycler_view_theme"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:paddingStart="8dp"
-                android:paddingEnd="8dp"
-                tools:itemCount="2"
-                tools:listitem="@layout/theme_items" />
-
             <androidx.appcompat.widget.AppCompatTextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_below="@id/recycler_view_theme"
-                android:layout_marginStart="@dimen/margin_standard"
-                android:layout_marginTop="@dimen/margin_standard"
-                android:layout_marginEnd="@dimen/margin_standard"
-                android:text="@string/warning_restart_activity_theme"
-                android:textAlignment="center"
-                android:textColor="?android:textColor"
-                android:textSize="@dimen/text_size_body2"
-                android:textStyle="bold" />
-
-            <Space
-                android:layout_width="wrap_content"
-                android:layout_height="40dp" />
-
-            <androidx.appcompat.widget.AppCompatTextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_below="@id/recycler_view_theme"
                 android:layout_marginStart="@dimen/margin_standard"
                 android:layout_marginTop="@dimen/margin_standard"
                 android:layout_marginEnd="@dimen/margin_standard"

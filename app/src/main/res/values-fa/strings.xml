@@ -34,7 +34,6 @@
     <string name="sleep_timer">تایم خواب</string>
     <string name="apply">اعمال</string>
     <string name="stop_timer">توقف تایمر</string>
-    <string name="warning_restart_activity_theme">اخطار! در صورت انتخاب سفارشی سازی برنامه به طور خودکار راه اندازی مجدد می شود.</string>
     <string name="system_theme">تم سیستم</string>
     <string name="appearance">شخصی سازی</string>
     <string name="dynamic_color_player_background">داینامیک شدن بکگراند موزیک پلیر</string>
